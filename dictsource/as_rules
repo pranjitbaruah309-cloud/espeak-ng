@@ -19,6 +19,8 @@
  ৮	8
  ৯	9
  য়	য়
+ ড়	ড়
+ ঢ়	ঢ়
 
 // Vowels
 
@@ -276,26 +278,28 @@
 
 
 .group শ
-        শ		SV  // or [s] ?
-        শ (B	S
-        
-        
+        শ		X@
+        শ (B	X
         শ (্ল	s
+        শ (্চ	s
+        শ (্ত	s
 
         
 .group ষ
-        ষ		SV   
-        ষ (B	S
+        ষ		X@
+        ষ (B	X
+        ষ (্ট	s
+        ষ (্ঠ	s
 
      
 .group স
-        স		X@  // or [s] ??
+        স		X@
         স (B	X        
         স (্থ	s
         স (্ত	s        
         স (্য	s  // সমস্যা        
-     _) স্ব	SV   // shb
-     _) স্ব (B     S
+     _) স্ব	X@
+     _) স্ব (B     X
 
         
 .group হ
@@ -307,13 +311,13 @@
         ক্ষ		k#k#V   // or [k#:] ?
         ক্ষ (B	k#k#
 
-.group ড়
-       ড়		r.V     //  can be ড plus nukta
-       ড় (B	r.
+.group ড়
+       ড়		r.V     //  can be ড plus nukta
+       ড় (B	r.
 
-.group ঢ়
-        ঢ়		hr.V	// can be ঢ plus nukta
-        ঢ় (B	hr.
+.group ঢ়
+        ঢ়		hr.V	// can be ঢ plus nukta
+        ঢ় (B	hr.
 
 .group য়
         য়		jV

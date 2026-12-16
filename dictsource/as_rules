@@ -155,13 +155,13 @@
 
 
 .group চ
-        চ		tSV
-        চ (B	tS
+        চ		sV
+        চ (B	s
 
 
 .group ছ
-        ছ 		tS#V
-        ছ  (B	tS#
+        ছ		sV
+        ছ (B	s
 
         
 .group জ
@@ -288,24 +288,27 @@
 .group শ
         শ		X@
         শ (B	X
-        শ (্ল	s
-        শ (্চ	s
-        শ (্ত	s
+        শ (্	S
+     ্) শ		SV
+     ্) শ (B	S
 
         
 .group ষ
         ষ		X@
         ষ (B	X
-        ষ (্ট	s
-        ষ (্ঠ	s
+        ষ (্	s
+     ্) ষ		sV
+     ্) ষ (B	s
 
      
 .group স
         স		X@
-        স (B	X        
-        স (্থ	s
-        স (্ত	s        
-        স (্য	s  // সমস্যা        
+        স (B	X
+        স (্	s
+     ্) স		sV
+     ্) স (B	s
+     ৎ) স		sV
+     ৎ) স (B	s
      _) স্ব	X@
      _) স্ব (B     X
 
@@ -348,9 +351,9 @@
         ঃ             // doubles the following consonant
       ঃ (_	H
 
-.group ্		// virama/hoshonto
+.group ্		//  virama/hoshonto
 	্
 
 
 
-//    D_) - (_D    bij'og
+//    D_) - (_D     bij'og

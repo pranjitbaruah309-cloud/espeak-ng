@@ -1,4 +1,3 @@
-
 // Translation rules for Assamese
 // input  by .
 // This file is UTF8 encoded
@@ -141,15 +140,15 @@ _dpt	_d'OX'omik_
 জ	JO
 ঝ	J#O
 ঞ	'iNO~
-ট	t.O
-ঠ	t.#O
-ড	d.O
-ঢ	d.#O
+ট	m,ud#en:ot.'O
+ঠ	m,ud#en:ot.#'O
+ড	m,ud#en:od.'O
+ঢ	m,ud#en:od.#'O
 ণ	m,odd#en.n.'O
-ত	tO
-থ	t#O
-দ	dO
-ধ	d#O
+ত	d,ontet'O
+থ	d,ontet#'O
+দ	d,onted'O
+ধ	d,onted#'O
 ন	d,ontenn'O
 প	pO
 ফ	fO      // or [p#O] ?
@@ -160,8 +159,8 @@ _dpt	_d'OX'omik_
 ৰ	rO
 ল	lO
 ৱ	wO
-শ	t,aleboS:'O
-ষ	m,ud#en:oS:'O
+শ	t,alebo'X:'O
+ষ	m,ud#en:o'X:'O
 স	d,onte'X:'O
 হ	hO
 ক্ষ	k,ojmud#en:oS:'O
@@ -194,8 +193,8 @@ _ঐ	oj
 া	'akar
 ি	hrOS:o'ikar
 ী	d'i:rg#ikar
-ূ	hrOS:o'ukar
-ু	d'i:rg#ukar
+ু	hrOS:o'ukar
+ূ	d'i:rg#ukar
 ৃ	r'ikar
 ে	'ekar
 ৈ	'ojkar
@@ -252,11 +251,11 @@ _?	pr'oSnOtSihnO
 আরু	$u $pause	// aaru : and
 অথরা	$u $pause	// athoba: or
 কিন্তু	$u $pause	// kintu: but
-যদি	$pause	// jodi: if
-তেতিয়া	$pause	// then
+যদি	$u $pause	// jodi: if
+তেতিয়া	$u $pause	// then
 অথচ	$u	// athacho: yet
 
 
 
 // Exceptions
-এটা	&ta 	// one piece, one 
+এটা	&ta 	// one piece, one

@@ -313,14 +313,25 @@
      ্) স (B	s
      ৎ) স		sV
      ৎ) স (B	s
-     _) স্ব	X@
-     _) স্ব (B     X
+        স্ব		ssV
+        স্ব (B	ss
+     _) স্ব		sV
+     _) স্ব (B	s
+     _) স্ৱ		sV
+     _) স্ৱ (B	s
 
         
 .group হ
         হ		hV  
         হ (B	h
         হ (_	ho
+        হ্য		JJ#V
+        হ্য (B	JJ#
+        হ্য়		JJ#V
+        হ্য় (B	JJ#
+        হ্ঞ		JJ#V
+        হ্ঞ (B	JJ#
+     _) হ্যা	h&
 
 .group ড়
        ড়		r.V     //  can be ড plus nukta

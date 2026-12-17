@@ -1,3 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" >
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="Information"
+        android:order="900">
+
+        <com.reecedunn.espeak.preference.InfoDialogPreference
+            android:title="About eSpeak Axom"
+            android:summary="Version 1.0.0 | App details and open-source credit"
+            android:dialogTitle="About eSpeak Axom"
+            android:dialogMessage="eSpeak Axom&#10;Version: 1.0.0&#10;Customized by: Pranjit Baruah&#10;&#10;eSpeak Axom is an offline Text-to-Speech (TTS) engine customized with improved Assamese (Axomiya) pronunciation rules for screen readers and everyday reading.&#10;&#10;Key Highlights:&#10;- Improved Assamese phonetic rules&#10;- Works 100% offline&#10;- Zero permissions required&#10;- Free and ad-free&#10;&#10;Open-Source Credit:&#10;Built on the open-source eSpeak NG speech synthesizer (licensed under GNU GPLv3)."
+            android:positiveButtonText="OK"
+            android:persistent="false" />
+
+        <com.reecedunn.espeak.preference.InfoDialogPreference
+            android:title="Privacy Policy"
+            android:summary="100% offline, zero data collection"
+            android:dialogTitle="Privacy Policy"
+            android:dialogMessage="eSpeak Axom (Version 1.0.0) respects your privacy completely.&#10;&#10;1. No Data Collection:&#10;This app does not collect, store, track, or share any personal information, usage data, or spoken text.&#10;&#10;2. 100% Offline Processing:&#10;All text-to-speech conversion happens completely offline on your device. No text or audio is ever sent to any external server.&#10;&#10;3. Zero Permissions:&#10;This app does not request permission to access the internet, contacts, storage, camera, microphone, or location.&#10;&#10;4. No Ads or Trackers:&#10;This app contains no advertisements and no third-party tracking tools.&#10;&#10;Developer: Pranjit Baruah"
+            android:positiveButtonText="OK"
+            android:persistent="false" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

@@ -78,6 +78,19 @@
             </intent-filter>
         </activity>
         <activity-alias
+            android:name=".AppLauncher"
+            android:targetActivity=".TtsSettingsActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/icon"
+            android:label="eSpeak Axom">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
             android:name=".WearLauncher"
             android:targetActivity=".TtsSettingsActivity"
             android:enabled="false"

@@ -4,7 +4,7 @@
         Source: App icon label.
         Description: The name of the application.
     -->
-  <string name="app_name" translatable="false">eSpeak by Pranjit Baruah</string>
+  <string name="app_name" translatable="false">eSpeak Axom by Pranjit Baruah</string>
 
   <!-- Voice Variants that are people's names. -->
   <string name="variant_klatt">Klatt</string>
@@ -83,9 +83,9 @@
   <string name="variant_steph3">Steph 3</string>
   <string name="variant_storm">Storm</string>
   <string name="variant_travis">Travis</string>
-  <string name="variant_tweaky">Tweaky</string>
+   <string name="variant_tweaky">Tweaky</string>
   <string name="variant_unirobot">UniRobot</string>
   <string name="variant_victor">Victor</string>
-  <string name="variant_zac">Zac</string>
+  <string  name="variant_zac">Zac</string>
 
 </resources>

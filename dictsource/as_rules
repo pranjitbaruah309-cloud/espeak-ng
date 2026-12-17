@@ -246,6 +246,12 @@
 .group ব
         ব		bV
         ব (B	b
+     ি) ব (_	bO
+     া) ব (_	bO
+     ু) ব (_	bO
+    ৰ্) ব (_	bO
+    র্) ব (_	bO
+    ম্) ব (_	bO
 
         
 .group ভ
@@ -289,6 +295,7 @@
         শ		X@
         শ (B	X
         শ (্	S
+        শ (ৃ	S
      ্) শ		SV
      ্) শ (B	S
 
@@ -309,6 +316,7 @@
         স		X@
         স (B	X
         স (্	s
+        স (ৃ	s
      ্) স		sV
      ্) স (B	s
      ৎ) স		sV
@@ -345,6 +353,12 @@
         য়		jV
     _) য় (B	j    
         য় (B	j
+     ি) য় (_	jO
+     ী) য় (_	jO
+     ে) য় (_	jO
+     C) য় (CA	j
+     া) য় (CA	j
+    আ) য় (CA	j
 
         
 .group হ্ব
@@ -356,7 +370,7 @@
         ৎ		t
 
 .group ঁ
-    C) ঁ	 O~     // candrabindu, nasalize the previous vowel/Consonants
+    C) ঁ	 O~     // candrabindu, nasalize  the previous vowel/Consonants
 
 .group ং
     A) ং	N     //  anusvara/onushshor
@@ -371,4 +385,4 @@
 
 
 
-//    D_) - (_D     bij'og
+//    D_) - (_D      bij'og

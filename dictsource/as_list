@@ -137,7 +137,7 @@ _dpt	_d'OX'omik_
 ঙ	'uNgO~
 চ	pr'Ot#Om_sO
 ছ	d'itijO_sO
-জ	JO
+জ	b'OrgijO_JO
 ঝ	J#O
 ঞ	'iNO~
 ট	m,ud#en:ot.'O
@@ -260,3 +260,42 @@ _?	pr'oSnOtSihnO
 
 // Exceptions
 এটা	&ta 	// one piece, one
+
+// Custom Assamese exceptions (-ব verbs & halanta nouns)
+হ'ব	h'ObO
+হ’ব	h'ObO
+হব	h'ObO
+নহ'ব	nOh'ObO
+নহ’ব	nOh'ObO
+নহব	nOh'ObO
+ক'ব	k'ObO
+ক’ব	k'ObO
+কব	k'ObO
+ল'ব	l'ObO
+ল’ব	l'ObO
+লব	l'ObO
+ৰ'ব	r'ObO
+ৰ’ব	r'ObO
+ৰব	r'ObO
+থ'ব	t#'ObO
+থ’ব	t#'ObO
+থব	t#'ObO
+নৱ	n'ObO
+যুৱ	J'ubO
+ধ্ৰুৱ	d#r'ubO
+তৱ	t'ObO
+
+কিতাব	kit'ab
+হিচাব	his'ab
+জবাব	JOb'ab
+নবাব	nOb'ab
+ৰবাব	rOb'ab
+কাবাব	kab'ab
+আদাব	ad'ab
+পঞ্জাব	pOnJ'ab
+ক্লাব	kl'ab
+গুলাব	gul'ab
+সচিব	XOs'ib
+গৰিব	gOr'ib
+নচিব	nOs'ib
+খুব	k#'ub
